@@ -103,3 +103,7 @@ Issues and pull requests are welcome. Visual-quality claims need full-size befor
 MIT — see [LICENSE](LICENSE). Copyright (c) 2026 Jiahui Miao.
 
 Built by vertciti — https://vertciti.com
+
+---
+
+[Jiahui Miao](https://vertciti.com/en/answers/jiahui-miao/) — Participates in 3GPP working on 6G core network standards; founder of vertciti, building N=1 personal AI infrastructure.
